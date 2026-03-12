@@ -23,6 +23,6 @@ Tableau
 
 Climate Dataset
 📷 Dashboard Preview
-<img width="1920" height="976" alt="image" src="https://github.com/user-attachments/assets/aa8b0662-f10b-48da-aff9-3d9c13bad758" />
+<img width="1821" height="741" alt="Climate Dashboard" src="https://github.com/user-attachments/assets/77c3d04b-31f5-43db-bf77-5bd21c7d02f8" />
 
-👉Tabealu Link: https://public.tableau.com/views/Climate_17733391803030/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+👉Tabealu Link: https://public.tableau.com/views/Climate_17733391803030/ClimateDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
